@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef1f5;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+form {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 25px 30px;
+    border-radius: 8px;
+    border: 1px solid #d8dde5;
+}
+
+h1 {
+    text-align: center;
+    color: #34495e;
+    margin-top: 0;
+}
+
+.field {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px;
+    font-size: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+input.valid {
+    border-color: #27ae60;
+}
+
+input.invalid {
+    border-color: #e74c3c;
+}
+
+.check {
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.error {
+    display: block;
+    color: #e74c3c;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+button {
+    padding: 10px 18px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2e86de;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1f6fbf;
+}
+
+.gray {
+    background-color: #8a929c;
+}
+
+.gray:hover {
+    background-color: #6c737c;
+}
+
+.small {
+    margin-top: 6px;
+    padding: 5px 10px;
+    font-size: 13px;
+    background-color: #95a5a6;
+}
+
+.small:hover {
+    background-color: #7f8c8d;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+#success {
+    color: #27ae60;
+    font-weight: bold;
+    text-align: center;
+}
